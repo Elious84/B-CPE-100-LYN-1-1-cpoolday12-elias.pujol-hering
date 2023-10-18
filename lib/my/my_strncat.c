@@ -1,0 +1,19 @@
+/*
+** EPITECH PROJECT, 2023
+** B-CPE-100-LYN-1-1-cpoolday04-elias.pujol-hering
+** File description:
+** my_stra.c
+*/
+
+char *my_strncat(char *dest, char const *src, int nb)
+{
+    int len_dest = my_strlen(dest);
+    int i = 0;
+
+    while (src[i] && i < nb) {
+        dest[len_dest + i] = src[i];
+        i++;
+    }
+    dest[len_dest + i] = '\0';
+    return dest;
+}
